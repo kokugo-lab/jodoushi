@@ -1,0 +1,89 @@
+/* =========================================================
+   紅葉の姫デザイン：色・書体・部品
+   元アプリ「紅葉の姫と学ぶ 重要助動詞」(index.html) から抜き出したもの。
+   使い方：<link rel="stylesheet" href="design-tokens.css"> と、下の Google Fonts を読みこむ。
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+   ========================================================= */
+:root{
+  --beni:#B3241C;   /* 紅：主色・姫・見出し */
+  --hi:#E8442E;     /* 緋：強調・傍線 */
+  --kuro:#221010;   /* 墨：本文の文字 */
+  --kinari:#FBF4EA; /* 生成り：紙・カード */
+  --kin:#D9A441;    /* 金：枠・飾り */
+  --take:#3E7A4E;   /* 竹：正解・よい */
+  --sora:#5B87B8;   /* 空色：空・補助 */
+  --mincho:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho','MS PMincho',serif;     /* 見出し・名札・古文 */
+  --maru:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Yu Gothic',sans-serif;         /* 本文・ボタン */
+}
+
+/* 七宝つなぎの紅い背景 */
+.shippou{
+  background-color:var(--beni);
+  background-image:
+    radial-gradient(circle at 100% 100%, transparent 44%, rgba(255,235,220,.10) 45%, rgba(255,235,220,.10) 49%, transparent 50%),
+    radial-gradient(circle at 0% 100%,   transparent 44%, rgba(255,235,220,.10) 45%, rgba(255,235,220,.10) 49%, transparent 50%),
+    radial-gradient(circle at 100% 0%,   transparent 44%, rgba(255,235,220,.10) 45%, rgba(255,235,220,.10) 49%, transparent 50%),
+    radial-gradient(circle at 0% 0%,     transparent 44%, rgba(255,235,220,.10) 45%, rgba(255,235,220,.10) 49%, transparent 50%),
+    linear-gradient(160deg, #C22A1E 0%, #A81E14 55%, #8E1710 100%);
+  background-size:72px 72px,72px 72px,72px 72px,72px 72px,100% 100%;
+}
+
+/* 縦書きの大見出し（タイトル画面） */
+.t-vtxt{writing-mode:vertical-rl;font-family:var(--mincho);font-weight:700;color:#fff;letter-spacing:.35em;text-shadow:0 2px 14px rgba(90,0,0,.6)}
+
+/* 生成りのボタン（下に小さな説明つき） */
+.t-btn{
+  font-family:var(--mincho);font-weight:700;font-size:18px;letter-spacing:.3em;
+  padding:13px 28px 13px 32px;border:none;border-radius:14px;cursor:pointer;
+  background:var(--kinari);color:var(--beni);box-shadow:0 4px 0 rgba(90,0,0,.45);transition:transform .12s;
+}
+.t-btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(90,0,0,.45)}
+.t-btn small{display:block;font-size:11px;letter-spacing:.15em;color:#9c6b1f;font-family:var(--maru)}
+
+/* 巻物カード（上下に金の帯） */
+.scroll-card{
+  background:var(--kinari);border-radius:16px;border-top:5px solid var(--kin);border-bottom:5px solid var(--kin);
+  box-shadow:0 8px 24px rgba(60,0,0,.5);padding:14px 16px;
+}
+.card-title{font-family:var(--mincho);font-weight:700;color:var(--beni);font-size:16px;letter-spacing:.2em;margin-bottom:8px;border-left:5px solid var(--beni);padding-left:9px}
+
+/* 会話ボックス（名札＋顔アイコン） */
+.dlg{
+  position:relative;padding:14px 16px 20px;min-height:110px;
+  background:linear-gradient(#FBF4EA,#F3E6D2);border-radius:18px;border:2px solid var(--kin);
+  box-shadow:0 -6px 24px rgba(60,0,0,.35);
+}
+.dlg-name{
+  position:absolute;top:-16px;left:14px;background:var(--beni);color:#fff;font-family:var(--mincho);
+  font-weight:700;font-size:14px;letter-spacing:.25em;padding:5px 16px;border-radius:12px;border:1.5px solid var(--kin);
+}
+.dlg-name.sora{background:var(--sora)}
+.dlg-face{position:absolute;top:-34px;right:12px;width:64px;height:64px;border-radius:50%;border:3px solid var(--kin);box-shadow:0 3px 10px rgba(60,0,0,.4);object-fit:cover;background:#fff}
+.dlg-text{font-size:15.5px;line-height:1.85;padding-top:8px;color:#33201a;font-weight:500;font-family:var(--maru)}
+.dlg-text b{color:var(--beni)}
+
+/* 二人のリアクション吹き出し（顔＋ふきだし） */
+.react-row{display:flex;align-items:flex-start;gap:9px}
+.react-row img{width:42px;height:42px;border-radius:50%;border:2.5px solid var(--kin);object-fit:cover;flex:none;background:#fff;box-shadow:0 2px 6px rgba(60,0,0,.3)}
+.react-row .rb{position:relative;background:#fff;border-radius:12px;padding:7px 11px;font-size:13.5px;line-height:1.6;color:#33201a;font-weight:600;border:1.5px solid var(--kin);flex:1;font-family:var(--maru)}
+.react-row.hime .rb{border-color:var(--beni)}
+.react-row.sora .rb{border-color:var(--sora)}
+.react-row .rb::before{content:'';position:absolute;left:-8px;top:14px;border-top:6px solid transparent;border-bottom:6px solid transparent;border-right:8px solid var(--kin)}
+.react-row.hime .rb::before{border-right-color:var(--beni)}
+.react-row.sora .rb::before{border-right-color:var(--sora)}
+.react-row .who{font-size:10px;font-weight:700;letter-spacing:.1em;margin-bottom:2px}
+.react-row.hime .who{color:var(--beni)}
+.react-row.sora .who{color:var(--sora)}
+
+/* 本文引用（古文・生徒の文の引用）と傍線 */
+.rei{background:#fff;border-radius:6px;padding:10px 12px;border:1.5px dashed var(--kin)}
+.rei .quote{font-family:var(--mincho);font-size:17px;font-weight:700;color:#40241a;line-height:1.7}
+.rei .quote u{text-decoration:none;border-bottom:3px solid var(--hi);padding-bottom:1px}
+.rei .note{font-size:13px;color:#7a5a3a;margin-top:5px}
+
+/* 立ち絵の動き */
+.ch-idle{animation:breathe 4.2s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:translateY(0) rotate(0deg) scale(1)}50%{transform:translateY(-7px) rotate(.5deg) scale(1.008)}}
+@keyframes joyhop{0%,100%{transform:translateY(0) rotate(0)}40%{transform:translateY(-26px) rotate(-1.5deg)}70%{transform:translateY(-6px) rotate(1deg)}}
+@keyframes oops{0%,100%{transform:rotate(0)}25%{transform:translateX(-8px) rotate(-1.2deg)}75%{transform:translateX(8px) rotate(1.2deg)}}
+@media (prefers-reduced-motion: reduce){.ch-idle{animation:none}}
