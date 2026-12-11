@@ -12,7 +12,8 @@ body{min-height:100vh;font-family:var(--maru);color:var(--kuro)}
 .wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:22px}
 h1{font-family:var(--mincho);color:#fff;text-align:center;letter-spacing:.4em;font-size:24px}
 .lead{color:#ffd9c9;text-align:center;font-size:12.5px;margin-top:-14px}
-.stage{display:flex;align-items:flex-end;justify-content:space-between;height:200px;overflow:hidden}
+.stage{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;height:200px;overflow:hidden}
+.stage img{min-width:0;max-width:32%;object-fit:cover;object-position:top}
 .stage img{height:100%;border-radius:6px;filter:drop-shadow(0 8px 22px rgba(60,0,0,.45))}
 .essay p{font-family:var(--mincho);font-size:16px;line-height:2;color:#40241a}
 .essay u{text-decoration:none;border-bottom:3px solid var(--hi)}
@@ -30,6 +31,7 @@ h1{font-family:var(--mincho);color:#fff;text-align:center;letter-spacing:.4em;fo
 
   <div class="stage" aria-hidden="true">
     <img class="ch-idle" src="images/hime.jpg" alt="">
+    <img class="ch-idle" src="images/hanabi.jpg" alt="" style="animation-delay:.4s">
     <img class="ch-idle" src="images/sora.jpg" alt="" style="animation-delay:.8s">
   </div>
 
@@ -39,11 +41,12 @@ h1{font-family:var(--mincho);color:#fff;text-align:center;letter-spacing:.4em;fo
   </section>
 
   <section class="talk">
-    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>一文目で立場を言い切っているのは、お見事ですわ。読み手が迷いませんもの。</div></div>
-    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>けれど理由が<b>一つきり</b>では、読み手はうなずいてくれませんの。反対の立場の人が首をかしげたままですわ。</div></div>
-    <div class="react-row sora"><img src="images/sora-face.jpg" alt=""><div class="rb"><div class="who">空</div>わたしも「〜だから」を一個書いたら満足しちゃいます……。二個目って、どうやって探すんですか？</div></div>
-    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>よい問いですわ、空。「制限すべきだ」と言う先生なら何を心配なさるか——そこから考えてごらんなさいませ。</div></div>
-    <div class="react-row sora"><img src="images/sora-face.jpg" alt=""><div class="rb"><div class="who">空</div>反対意見を先に考える……！　それなら書けそうです！</div></div>
+    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>一文目で立場を言い切っているのは、よくできました。読み手が迷いませんね。</div></div>
+    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>けれど理由が<b>一つきり</b>では、読み手はうなずいてくれませんよ。反対の立場の人が首をかしげたままです。</div></div>
+    <div class="react-row hanabi"><img src="images/hanabi-face.jpg" alt=""><div class="rb"><div class="who">花火</div>えー、理由って一個あれば十分じゃないの？</div></div>
+    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>「制限すべきだ」と言う先生なら何を心配なさるか——そこから考えてみましょう。</div></div>
+    <div class="react-row sora"><img src="images/sora-face.jpg" alt=""><div class="rb"><div class="who">空</div>反対意見を先に考えて、それに答えるのが二つ目の理由……なんですね。</div></div>
+    <div class="react-row hanabi"><img src="images/hanabi-face.jpg" alt=""><div class="rb"><div class="who">花火</div>よーし、書いてみる！　空、いっしょにがんばろ！</div></div>
   </section>
 
   <section class="scroll-card">
@@ -58,7 +61,7 @@ h1{font-family:var(--mincho);color:#fff;text-align:center;letter-spacing:.4em;fo
 
   <div class="btns">
     <button class="t-btn">書きなおして出す<small>もう一度みてもらう</small></button>
-    <button class="t-btn">質問する<small>姫と空にきく</small></button>
+    <button class="t-btn">質問する<small>姫たちにきく</small></button>
   </div>
 </div>
 </body>

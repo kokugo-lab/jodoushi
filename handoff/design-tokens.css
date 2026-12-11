@@ -1,6 +1,6 @@
 /* =========================================================
    紅葉の姫デザイン：色・書体・部品
-   元アプリ「紅葉の姫と学ぶ 重要助動詞」(index.html) から抜き出したもの。
+   「紅葉の姫と学ぶ 重要助動詞」と「紅葉の姫と学ぶ古典」(koten.netlify.app) から抜き出したもの。
    使い方：<link rel="stylesheet" href="design-tokens.css"> と、下の Google Fonts を読みこむ。
    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
    ========================================================= */
@@ -11,7 +11,9 @@
   --kinari:#FBF4EA; /* 生成り：紙・カード */
   --kin:#D9A441;    /* 金：枠・飾り */
   --take:#3E7A4E;   /* 竹：正解・よい */
-  --sora:#5B87B8;   /* 空色：空・補助 */
+  --sora:#2C3E66;   /* 藍：空（「紅葉の姫と学ぶ古典」の色）。旧「重要助動詞」では空色 #5B87B8 */
+  --hanabi:#B8621B; /* 橙：花火 */
+  --ok:#3E7A4E; --ng:#B3261E; /* 正解・不正解 */
   --mincho:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho','MS PMincho',serif;     /* 見出し・名札・古文 */
   --maru:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Yu Gothic',sans-serif;         /* 本文・ボタン */
 }
@@ -58,6 +60,7 @@
   font-weight:700;font-size:14px;letter-spacing:.25em;padding:5px 16px;border-radius:12px;border:1.5px solid var(--kin);
 }
 .dlg-name.sora{background:var(--sora)}
+.dlg-name.hanabi{background:var(--hanabi)}
 .dlg-face{position:absolute;top:-34px;right:12px;width:64px;height:64px;border-radius:50%;border:3px solid var(--kin);box-shadow:0 3px 10px rgba(60,0,0,.4);object-fit:cover;background:#fff}
 .dlg-text{font-size:15.5px;line-height:1.85;padding-top:8px;color:#33201a;font-weight:500;font-family:var(--maru)}
 .dlg-text b{color:var(--beni)}
@@ -68,12 +71,15 @@
 .react-row .rb{position:relative;background:#fff;border-radius:12px;padding:7px 11px;font-size:13.5px;line-height:1.6;color:#33201a;font-weight:600;border:1.5px solid var(--kin);flex:1;font-family:var(--maru)}
 .react-row.hime .rb{border-color:var(--beni)}
 .react-row.sora .rb{border-color:var(--sora)}
+.react-row.hanabi .rb{border-color:var(--hanabi)}
 .react-row .rb::before{content:'';position:absolute;left:-8px;top:14px;border-top:6px solid transparent;border-bottom:6px solid transparent;border-right:8px solid var(--kin)}
 .react-row.hime .rb::before{border-right-color:var(--beni)}
 .react-row.sora .rb::before{border-right-color:var(--sora)}
+.react-row.hanabi .rb::before{border-right-color:var(--hanabi)}
 .react-row .who{font-size:10px;font-weight:700;letter-spacing:.1em;margin-bottom:2px}
 .react-row.hime .who{color:var(--beni)}
 .react-row.sora .who{color:var(--sora)}
+.react-row.hanabi .who{color:var(--hanabi)}
 
 /* 本文引用（古文・生徒の文の引用）と傍線 */
 .rei{background:#fff;border-radius:6px;padding:10px 12px;border:1.5px dashed var(--kin)}
