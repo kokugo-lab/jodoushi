@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小論文の間 見本</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="design-tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:var(--maru);color:var(--kuro)}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:22px}
+h1{font-family:var(--mincho);color:#fff;text-align:center;letter-spacing:.4em;font-size:24px}
+.lead{color:#ffd9c9;text-align:center;font-size:12.5px;margin-top:-14px}
+.stage{display:flex;align-items:flex-end;justify-content:space-between;height:200px;overflow:hidden}
+.stage img{height:100%;border-radius:6px;filter:drop-shadow(0 8px 22px rgba(60,0,0,.45))}
+.essay p{font-family:var(--mincho);font-size:16px;line-height:2;color:#40241a}
+.essay u{text-decoration:none;border-bottom:3px solid var(--hi)}
+.talk{display:grid;gap:10px}
+.next{background:#fff;border:2px solid var(--take);border-radius:12px;padding:10px 14px;font-weight:700;color:var(--take);font-size:14px}
+.points{list-style:none;display:grid;gap:6px;font-size:13.5px;line-height:1.7}
+.points li::before{content:'◆ ';color:var(--beni)}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+</style>
+</head>
+<body class="shippou">
+<div class="wrap">
+  <h1>小論文の間</h1>
+  <p class="lead">見本画面です。中のセリフは、system-prompt.md の型で AI が返す例です</p>
+
+  <div class="stage" aria-hidden="true">
+    <img class="ch-idle" src="images/hime.jpg" alt="">
+    <img class="ch-idle" src="images/sora.jpg" alt="" style="animation-delay:.8s">
+  </div>
+
+  <section class="scroll-card essay">
+    <div class="card-title">あなたの小論文（冒頭）</div>
+    <p>私は、高校生のスマートフォン利用を学校が制限すべきではないと考える。<u>なぜなら、自分で使い方を決める力が身につくからである。</u>実際に私も……</p>
+  </section>
+
+  <section class="talk">
+    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>一文目で立場を言い切っているのは、お見事ですわ。読み手が迷いませんもの。</div></div>
+    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>けれど理由が<b>一つきり</b>では、読み手はうなずいてくれませんの。反対の立場の人が首をかしげたままですわ。</div></div>
+    <div class="react-row sora"><img src="images/sora-face.jpg" alt=""><div class="rb"><div class="who">空</div>わたしも「〜だから」を一個書いたら満足しちゃいます……。二個目って、どうやって探すんですか？</div></div>
+    <div class="react-row hime"><img src="images/hime-face.jpg" alt=""><div class="rb"><div class="who">紅葉の姫</div>よい問いですわ、空。「制限すべきだ」と言う先生なら何を心配なさるか——そこから考えてごらんなさいませ。</div></div>
+    <div class="react-row sora"><img src="images/sora-face.jpg" alt=""><div class="rb"><div class="who">空</div>反対意見を先に考える……！　それなら書けそうです！</div></div>
+  </section>
+
+  <section class="scroll-card">
+    <div class="card-title">ほかに気になったところ</div>
+    <ul class="points">
+      <li>「実際に私も……」の体験は、理由を支える例として書く位置を決めましょう</li>
+      <li>文末の「〜と思う」と「〜である」がまじっています。どちらかにそろえましょう</li>
+    </ul>
+  </section>
+
+  <div class="next">つぎにやること：反対の立場からの心配を一つ書き出し、それへの答えを二つ目の理由にする</div>
+
+  <div class="btns">
+    <button class="t-btn">書きなおして出す<small>もう一度みてもらう</small></button>
+    <button class="t-btn">質問する<small>姫と空にきく</small></button>
+  </div>
+</div>
+</body>
+</html>
